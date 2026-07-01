@@ -1,0 +1,21 @@
+{
+ "creation": "2026-07-01 00:00:00.000000",
+ "doctype": "Number Card",
+ "document_type": "Sequenced Email",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Sequenced Email\",\"status\",\"=\",\"Active\"]]",
+ "function": "Count",
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Active Sequenced Emails",
+ "method": null,
+ "modified": "2026-07-01 00:00:00.000000",
+ "module": "Email Sequencer",
+ "name": "Active Sequenced Emails",
+ "owner": "Administrator",
+ "report_field": null,
+ "report_function": null,
+ "show_percentage_stats": 1,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}

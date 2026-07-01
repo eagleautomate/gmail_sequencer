@@ -1,0 +1,202 @@
+{
+ "actions": [],
+ "autoname": "field:email_address",
+ "creation": "2026-07-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "email_address",
+  "enabled",
+  "oauth_section",
+  "client_id",
+  "client_secret",
+  "column_break_oauth",
+  "refresh_token",
+  "access_token",
+  "token_expiry",
+  "limits_section",
+  "daily_send_limit",
+  "sent_today",
+  "counter_reset_on",
+  "column_break_limits",
+  "min_gap_seconds",
+  "max_gap_seconds",
+  "window_section",
+  "window_start",
+  "window_end",
+  "column_break_window",
+  "send_on_weekends",
+  "sync_section",
+  "last_history_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Email Address",
+   "options": "Email",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "oauth_section",
+   "fieldtype": "Section Break",
+   "label": "Google OAuth2"
+  },
+  {
+   "fieldname": "client_id",
+   "fieldtype": "Data",
+   "label": "Client ID"
+  },
+  {
+   "fieldname": "client_secret",
+   "fieldtype": "Password",
+   "label": "Client Secret"
+  },
+  {
+   "fieldname": "column_break_oauth",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "refresh_token",
+   "fieldtype": "Password",
+   "label": "Refresh Token",
+   "read_only": 1
+  },
+  {
+   "fieldname": "access_token",
+   "fieldtype": "Password",
+   "label": "Access Token",
+   "read_only": 1
+  },
+  {
+   "fieldname": "token_expiry",
+   "fieldtype": "Datetime",
+   "label": "Token Expiry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "limits_section",
+   "fieldtype": "Section Break",
+   "label": "Sending Limits"
+  },
+  {
+   "default": "350",
+   "fieldname": "daily_send_limit",
+   "fieldtype": "Int",
+   "label": "Daily Send Limit"
+  },
+  {
+   "default": "0",
+   "fieldname": "sent_today",
+   "fieldtype": "Int",
+   "label": "Sent Today",
+   "read_only": 1
+  },
+  {
+   "fieldname": "counter_reset_on",
+   "fieldtype": "Date",
+   "label": "Counter Reset On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_limits",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "40",
+   "description": "Minimum random pause between sends within a run.",
+   "fieldname": "min_gap_seconds",
+   "fieldtype": "Int",
+   "label": "Min Gap (seconds)"
+  },
+  {
+   "default": "120",
+   "description": "Maximum random pause between sends within a run.",
+   "fieldname": "max_gap_seconds",
+   "fieldtype": "Int",
+   "label": "Max Gap (seconds)"
+  },
+  {
+   "fieldname": "window_section",
+   "fieldtype": "Section Break",
+   "label": "Sending Window (account local server time)"
+  },
+  {
+   "default": "09:00:00",
+   "fieldname": "window_start",
+   "fieldtype": "Time",
+   "label": "Window Start"
+  },
+  {
+   "default": "18:00:00",
+   "fieldname": "window_end",
+   "fieldtype": "Time",
+   "label": "Window End"
+  },
+  {
+   "fieldname": "column_break_window",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "send_on_weekends",
+   "fieldtype": "Check",
+   "label": "Send on Weekends"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "sync_section",
+   "fieldtype": "Section Break",
+   "label": "Sync State"
+  },
+  {
+   "description": "Latest Gmail history id processed for reply/bounce polling.",
+   "fieldname": "last_history_id",
+   "fieldtype": "Data",
+   "label": "Last History ID",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Email Sequencer",
+ "name": "Gmail Account",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Sequence Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

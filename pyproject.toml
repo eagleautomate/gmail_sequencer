@@ -1,0 +1,23 @@
+[project]
+name = "email_sequencer"
+authors = [
+    { name = "Anyway Labs", email = "mn@anywaylabs.ai" }
+]
+description = "Automated, LLM-personalized cold-email sequencer sending through Gmail via the Gmail API."
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # Frappe/ERPNext already ship `requests`; listed here for standalone installs.
+    "requests>=2.28.0",
+    # google-auth is optional; the app uses raw requests for all OAuth/token flows.
+    # Uncomment if you prefer library-based token handling:
+    # "google-auth>=2.0.0",
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.flit.module]
+name = "email_sequencer"

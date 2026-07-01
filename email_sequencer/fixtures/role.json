@@ -1,0 +1,20 @@
+[
+ {
+  "doctype": "Role",
+  "name": "Sequence Manager",
+  "role_name": "Sequence Manager",
+  "desk_access": 1,
+  "disabled": 0,
+  "is_custom": 1,
+  "restrict_to_domain": null,
+  "two_factor_auth": 0,
+  "search_bar": 1,
+  "notifications": 1,
+  "list_sidebar": 1,
+  "bulk_actions": 1,
+  "view_switcher": 1,
+  "form_sidebar": 1,
+  "timeline": 1,
+  "dashboard": 1
+ }
+]

@@ -1,0 +1,17 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+recursive-include email_sequencer *.css
+recursive-include email_sequencer *.csv
+recursive-include email_sequencer *.html
+recursive-include email_sequencer *.ico
+recursive-include email_sequencer *.js
+recursive-include email_sequencer *.json
+recursive-include email_sequencer *.md
+recursive-include email_sequencer *.png
+recursive-include email_sequencer *.py
+recursive-include email_sequencer *.svg
+recursive-include email_sequencer *.txt
+recursive-exclude email_sequencer *.pyc
